@@ -1,0 +1,242 @@
+[
+  {
+    "id": 1,
+    "nombre": "Botella Térmica Acero Inoxidable 500 ml",
+    "tienda": "Casaideas",
+    "categoria": "Hogar y Deco",
+    "precio_clp": 9990,
+    "descripcion": "Botella térmica reutilizable de acero inoxidable, ideal para mantener bebidas frías o calientes en la oficina.",
+    "url": "https://www.casaideas.cl/buscar?q=botella+termica",
+    "etiquetas": ["oficina", "unisex", "eco"]
+  },
+  {
+    "id": 2,
+    "nombre": "Taza con Infusor de Té Cerámica",
+    "tienda": "Casaideas",
+    "categoria": "Hogar y Deco",
+    "precio_clp": 7990,
+    "descripcion": "Taza de cerámica con infusor metálico y tapa, perfecta para amantes del té e infusiones.",
+    "url": "https://www.casaideas.cl/buscar?q=taza+infusor",
+    "etiquetas": ["té", "oficina", "clásico"]
+  },
+  {
+    "id": 3,
+    "nombre": "Difusor de Aroma con Varillas 100 ml",
+    "tienda": "Casaideas",
+    "categoria": "Hogar y Deco",
+    "precio_clp": 8990,
+    "descripcion": "Difusor ambiental con varillas de bambú y aroma suave para escritorio o dormitorio.",
+    "url": "https://www.casaideas.cl/buscar?q=difusor",
+    "etiquetas": ["hogar", "aroma", "relajo"]
+  },
+  {
+    "id": 4,
+    "nombre": "Mini Juego de Mesa Taca-Taca Portátil",
+    "tienda": "Casaideas",
+    "categoria": "Juegos y Libros",
+    "precio_clp": 14990,
+    "descripcion": "Juego de mesa compacto de madera para compartir en pausas de oficina o reuniones.",
+    "url": "https://www.casaideas.cl/buscar?q=juego+mesa",
+    "etiquetas": ["entretenimiento", "grupal", "oficina"]
+  },
+  {
+    "id": 5,
+    "nombre": "Mochila Plegable Compacta de Viaje",
+    "tienda": "Casaideas",
+    "categoria": "Accesorios y Moda",
+    "precio_clp": 9990,
+    "descripcion": "Mochila ligera plegable en su propio bolsillo, muy práctica para salidas o deporte.",
+    "url": "https://www.casaideas.cl/buscar?q=mochila+plegable",
+    "etiquetas": ["viaje", "práctico", "unisex"]
+  },
+  {
+    "id": 6,
+    "nombre": "Vaso Térmico Tumbler 600 ml con Bombilla",
+    "tienda": "Falabella",
+    "categoria": "Hogar y Deco",
+    "precio_clp": 12990,
+    "descripcion": "Vaso térmico estilo tumbler con tapa hermética y bombilla reutilizable.",
+    "url": "https://www.falabella.com/falabella-cl/search?Ntt=vaso+termico",
+    "etiquetas": ["tendencia", "oficina", "unisex"]
+  },
+  {
+    "id": 7,
+    "nombre": "Parlante Bluetooth Portátil Compacto",
+    "tienda": "Falabella",
+    "categoria": "Tecnología",
+    "precio_clp": 17990,
+    "descripcion": "Parlante inalámbrico recargable por USB-C, tamaño de bolsillo con buena potencia.",
+    "url": "https://www.falabella.com/falabella-cl/search?Ntt=parlante+bluetooth",
+    "etiquetas": ["música", "tech", "unisex"]
+  },
+  {
+    "id": 8,
+    "nombre": "Juego de Cartas Rápido para Fiestas",
+    "tienda": "Falabella",
+    "categoria": "Juegos y Libros",
+    "precio_clp": 11990,
+    "descripcion": "Juego de cartas dinámico ideal para animar reuniones familiares o con amigos.",
+    "url": "https://www.falabella.com/falabella-cl/search?Ntt=juego+de+cartas",
+    "etiquetas": ["fiesta", "grupal", "divertido"]
+  },
+  {
+    "id": 9,
+    "nombre": "Set Piedra Gua Sha + Rodillo Facial Jade",
+    "tienda": "Falabella",
+    "categoria": "Belleza y Autocuidado",
+    "precio_clp": 9990,
+    "descripcion": "Kit de masaje facial para rutina de skincare y relajación.",
+    "url": "https://www.falabella.com/falabella-cl/search?Ntt=gua+sha",
+    "etiquetas": ["skincare", "autocuidado", "bienestar"]
+  },
+  {
+    "id": 10,
+    "nombre": "Cosmetiquero / Neceser de Viaje Impermeable",
+    "tienda": "Falabella",
+    "categoria": "Accesorios y Moda",
+    "precio_clp": 10990,
+    "descripcion": "Organizador compacto con múltiples compartimentos para viaje o cartera.",
+    "url": "https://www.falabella.com/falabella-cl/search?Ntt=cosmetiquero",
+    "etiquetas": ["viaje", "orden", "práctico"]
+  },
+  {
+    "id": 11,
+    "nombre": "Tarjetero Minimalista Eco-Cuero",
+    "tienda": "Paris",
+    "categoria": "Accesorios y Moda",
+    "precio_clp": 12990,
+    "descripcion": "Tarjetero delgado con espacio para 6 tarjetas y billetes, diseño sobrio.",
+    "url": "https://www.paris.cl/search?q=tarjetero",
+    "etiquetas": ["elegante", "unisex", "diario"]
+  },
+  {
+    "id": 12,
+    "nombre": "Banano Deportivo Urbano Ligero",
+    "tienda": "Paris",
+    "categoria": "Accesorios y Moda",
+    "precio_clp": 15990,
+    "descripcion": "Banano con cierre doble y correa ajustable, ideal para caminatas o conciertos.",
+    "url": "https://www.paris.cl/search?q=banano",
+    "etiquetas": ["urbano", "deporte", "unisex"]
+  },
+  {
+    "id": 13,
+    "nombre": "Libro Best Seller Novela / Bienestar",
+    "tienda": "Paris",
+    "categoria": "Juegos y Libros",
+    "precio_clp": 16990,
+    "descripcion": "Edición tapa blanda de títulos destacados de ficción o desarrollo personal.",
+    "url": "https://www.paris.cl/search?q=libros",
+    "etiquetas": ["lectura", "cultura", "clásico"]
+  },
+  {
+    "id": 14,
+    "nombre": "Set de Velas Aromáticas Soy Wax (3 unid.)",
+    "tienda": "Paris",
+    "categoria": "Hogar y Deco",
+    "precio_clp": 14990,
+    "descripcion": "Trío de velas aromáticas en frasco de vidrio reutilizable con aromas cítricos y vainilla.",
+    "url": "https://www.paris.cl/search?q=velas+aromaticas",
+    "etiquetas": ["hogar", "aroma", "regalo"]
+  },
+  {
+    "id": 15,
+    "nombre": "Audífonos Inalámbricos Bluetooth TWS",
+    "tienda": "Ripley",
+    "categoria": "Tecnología",
+    "precio_clp": 18990,
+    "descripcion": "Audífonos true wireless con estuche de carga y micrófono integrado para llamadas.",
+    "url": "https://simple.ripley.cl/search/audifonos%20bluetooth",
+    "etiquetas": ["tech", "música", "oficina"]
+  },
+  {
+    "id": 16,
+    "nombre": "Organizador de Escritorio en Acrílico",
+    "tienda": "Ripley",
+    "categoria": "Hogar y Deco",
+    "precio_clp": 11990,
+    "descripcion": "Organizador modular transparente para lápices, notas y accesorios de escritorio.",
+    "url": "https://simple.ripley.cl/search/organizador%20escritorio",
+    "etiquetas": ["oficina", "orden", "teletrabajo"]
+  },
+  {
+    "id": 17,
+    "nombre": "Agenda Planificador Anual 2027 Tapa Dura",
+    "tienda": "Ripley",
+    "categoria": "Juegos y Libros",
+    "precio_clp": 13990,
+    "descripcion": "Planificador semanal con stickers, elástico de cierre y bolsillo interior.",
+    "url": "https://simple.ripley.cl/search/agenda%20planificador",
+    "etiquetas": ["oficina", "orden", "año nuevo"]
+  },
+  {
+    "id": 18,
+    "nombre": "Soporte Plegable de Aluminio para Celular",
+    "tienda": "Ripley",
+    "categoria": "Tecnología",
+    "precio_clp": 7990,
+    "descripcion": "Soporte ajustable de escritorio compatible con smartphones y tablets.",
+    "url": "https://simple.ripley.cl/search/soporte%20celular",
+    "etiquetas": ["tech", "teletrabajo", "económico"]
+  },
+  {
+    "id": 19,
+    "nombre": "Peluche Suave Colección Animalitos",
+    "tienda": "Miniso",
+    "categoria": "Hogar y Deco",
+    "precio_clp": 9990,
+    "descripcion": "Cojín peluche ultra suave, ideal para decorar el sillón o regalar un detalle tierno.",
+    "url": "https://www.miniso.cl/search?q=peluche",
+    "etiquetas": ["tierno", "decoración", "regalo"]
+  },
+  {
+    "id": 20,
+    "nombre": "Set de Mascarillas Faciales Hidratantes (5 unid.)",
+    "tienda": "Miniso",
+    "categoria": "Belleza y Autocuidado",
+    "precio_clp": 6990,
+    "descripcion": "Pack de 5 mascarillas de tela con ácido hialurónico y extractos naturales.",
+    "url": "https://www.miniso.cl/search?q=mascarilla",
+    "etiquetas": ["skincare", "económico", "autocuidado"]
+  },
+  {
+    "id": 21,
+    "nombre": "Mousepad Ergonómico con Apoyo de Gel",
+    "tienda": "Miniso",
+    "categoria": "Tecnología",
+    "precio_clp": 5990,
+    "descripcion": "Alfombrilla para mouse con reposamuñecas suave para jornadas largas de computador.",
+    "url": "https://www.miniso.cl/search?q=mousepad",
+    "etiquetas": ["oficina", "económico", "teletrabajo"]
+  },
+  {
+    "id": 22,
+    "nombre": "Pack Café de Grano Molido Gourmet 250 g",
+    "tienda": "Falabella",
+    "categoria": "Gourmet y Café",
+    "precio_clp": 10990,
+    "descripcion": "Café tostado medio de especialidad, ideal para prensa francesa o cafetera italiana.",
+    "url": "https://www.falabella.com/falabella-cl/search?Ntt=cafe+gourmet",
+    "etiquetas": ["café", "gourmet", "unisex"]
+  },
+  {
+    "id": 23,
+    "nombre": "Lata de Té Gourmet en Hojas 100 g",
+    "tienda": "Paris",
+    "categoria": "Gourmet y Café",
+    "precio_clp": 11990,
+    "descripcion": "Mezcla aromática de té negro con frutos rojos o bergamota en lata metálica.",
+    "url": "https://www.paris.cl/search?q=te+gourmet",
+    "etiquetas": ["té", "gourmet", "elegante"]
+  },
+  {
+    "id": 24,
+    "nombre": "Caja de Chocolates Finos Artesanales 180 g",
+    "tienda": "Ripley",
+    "categoria": "Gourmet y Café",
+    "precio_clp": 12990,
+    "descripcion": "Selección de bombones y trufas de cacao chileno listos para regalar.",
+    "url": "https://simple.ripley.cl/search/chocolates",
+    "etiquetas": ["dulce", "clásico", "compartir"]
+  }
+]

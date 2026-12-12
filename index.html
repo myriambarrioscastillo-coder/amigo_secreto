@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Amigo Secreto Chile | Regalos hasta $20.000</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <div class="hero-top">
+        <span class="badge">Retail Chile · Tope $20.000 CLP</span>
+        <button id="btn-favoritos" class="btn-fav-toggle" type="button">
+          ♥ Mi Lista (<span id="fav-count">0</span>)
+        </button>
+      </div>
+      <h1>Buscador de Regalos para Amigo Secreto</h1>
+      <p class="subtitle">
+        Encuentra ideas reales en tiendas de retail chileno (Casaideas, Falabella, Paris, Ripley y Miniso) por $20.000 CLP o menos.
+      </p>
+
+      <section class="api-bar" aria-label="Indicadores económicos en tiempo real">
+        <div class="api-item">
+          <span class="api-label">Dólar observado (mindicador.cl)</span>
+          <strong id="usd-value">Cargando...</strong>
+        </div>
+        <div class="api-item">
+          <span class="api-label">Tope $20.000 CLP en USD</span>
+          <strong id="budget-usd">Cargando...</strong>
+        </div>
+        <div class="api-item">
+          <span class="api-label">Valor UF hoy</span>
+          <strong id="uf-value">Cargando...</strong>
+        </div>
+        <div class="api-item">
+          <span class="api-label">Actualización API</span>
+          <span id="api-date">Consultando...</span>
+        </div>
+      </section>
+      <p id="api-error" class="api-error hidden"></p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="filters-panel" aria-label="Filtros de búsqueda">
+      <div class="filter-group search-group">
+        <label for="search-input">Buscar regalo o etiqueta</label>
+        <input id="search-input" type="search" placeholder="Ej: taza, audífonos, café, oficina..." />
+      </div>
+
+      <div class="filter-group">
+        <label for="store-select">Tienda</label>
+        <select id="store-select">
+          <option value="todas">Todas las tiendas</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <label for="category-select">Categoría</label>
+        <select id="category-select">
+          <option value="todas">Todas las categorías</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <label for="sort-select">Ordenar por</label>
+        <select id="sort-select">
+          <option value="precio-asc">Menor a mayor precio</option>
+          <option value="precio-desc">Mayor a menor precio</option>
+          <option value="nombre-asc">Nombre (A-Z)</option>
+        </select>
+      </div>
+
+      <div class="filter-group range-group">
+        <label for="price-range">
+          Precio máximo: <strong id="price-range-label">$20.000</strong>
+        </label>
+        <input id="price-range" type="range" min="5000" max="20000" step="500" value="20000" />
+      </div>
+
+      <div class="filter-actions">
+        <button id="btn-reset" class="btn-secondary" type="button">Limpiar filtros</button>
+      </div>
+    </section>
+
+    <div class="results-header">
+      <p id="results-count">Mostrando 0 regalos</p>
+      <span id="view-mode-label" class="view-pill hidden">Viendo: Mi Lista de Favoritos</span>
+    </div>
+
+    <section id="gifts-grid" class="gifts-grid" aria-live="polite"></section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>
+        Prototipo académico · Laboratorio Aplicado N.º 1 (FEN UTalca). Datos de catálogo en <code>data/regalos.json</code> y <code>data/regalos.csv</code>. Indicadores vía <a href="https://mindicador.cl/api" target="_blank" rel="noopener noreferrer">mindicador.cl/api</a>.
+      </p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
