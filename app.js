@@ -64,7 +64,10 @@ async function loadIndicators() {
 
 async function loadGifts() {
   try {
-    const response = await fetch("data/regalos.json");
+    let response = await fetch("data/regalos.json");
+    if (!response.ok) {
+      response = await fetch("regalos.json");
+    }
     if (!response.ok) {
       throw new Error(`HTTP ${response.status}`);
     }
