@@ -137,6 +137,25 @@ function toggleFavorite(id) {
   render();
 }
 
+const categoryImages = {
+  "Hogar y Deco": "https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=600&q=75",
+  "Tecnología": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=600&q=75",
+  "Juegos y Libros": "https://images.unsplash.com/photo-1610890716171-6b1bb98ffd09?auto=format&fit=crop&w=600&q=75",
+  "Accesorios y Moda": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=600&q=75",
+  "Belleza y Autocuidado": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=600&q=75",
+  "Gourmet y Café": "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=600&q=75",
+};
+
+const fallbackImg =
+  "data:image/svg+xml;utf8," +
+  encodeURIComponent(
+    `<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220"><rect width="400" height="220" fill="#e2e8f0"/><text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="#64748b" font-family="sans-serif" font-size="18">Regalo Amigo Secreto</text></svg>`
+  );
+
+function getGiftImage(item) {
+  return item.imagen || categoryImages[item.categoria] || fallbackImg;
+}
+
 function render() {
   els.favCount.textContent = state.favorites.size;
   els.btnFavs.classList.toggle("active", state.onlyFavorites);
@@ -166,33 +185,44 @@ function render() {
 
       return `
         <article class="card">
-          <div>
-            <div class="card-top">
-              <span class="store-tag">${item.tienda}</span>
-              <span class="cat-tag">${item.categoria}</span>
-            </div>
-            <h2>${item.nombre}</h2>
-            <p class="card-desc">${item.descripcion}</p>
+          <div class="card-img-wrap">
+            <img
+              class="card-img"
+              src="${getGiftImage(item)}"
+              alt="${item.nombre}"
+              loading="lazy"
+              onerror="this.onerror=null;this.src='${fallbackImg}';"
+            />
           </div>
-          <div>
-            <div class="tags-row">${tagsHtml}</div>
-            <div class="card-footer">
-              <div>
-                <span class="price">${formatCLP(item.precio_clp)}</span>
-                ${usdText ? `<span class="price-usd">${usdText}</span>` : ""}
+          <div class="card-body">
+            <div>
+              <div class="card-top">
+                <span class="store-tag">${item.tienda}</span>
+                <span class="cat-tag">${item.categoria}</span>
               </div>
-              <div class="card-actions">
-                <button
-                  class="btn-heart ${isFav ? "saved" : ""}"
-                  type="button"
-                  data-id="${item.id}"
-                  title="Guardar en Mi Lista"
-                >
-                  ${isFav ? "♥" : "♡"}
-                </button>
-                <a class="btn-link" href="${item.url}" target="_blank" rel="noopener noreferrer">
-                  Ver tienda
-                </a>
+              <h2>${item.nombre}</h2>
+              <p class="card-desc">${item.descripcion}</p>
+            </div>
+            <div>
+              <div class="tags-row">${tagsHtml}</div>
+              <div class="card-footer">
+                <div>
+                  <span class="price">${formatCLP(item.precio_clp)}</span>
+                  ${usdText ? `<span class="price-usd">${usdText}</span>` : ""}
+                </div>
+                <div class="card-actions">
+                  <button
+                    class="btn-heart ${isFav ? "saved" : ""}"
+                    type="button"
+                    data-id="${item.id}"
+                    title="Guardar en Mi Lista"
+                  >
+                    ${isFav ? "♥" : "♡"}
+                  </button>
+                  <a class="btn-link" href="${item.url}" target="_blank" rel="noopener noreferrer">
+                    Ver tienda
+                  </a>
+                </div>
               </div>
             </div>
           </div>
